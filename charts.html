@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Charts | Mindset Trades</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<nav><div class="logo">MINDSET<span>TRADES</span></div>
+<div class="nav-links"><a href="index.html">Home</a><a href="charts.html">Live Charts</a><a href="signals.html">Signals</a><a href="learn.html">Learn</a></div>
+<a href="https://t.me/Mindsetisevery" target="_blank" class="btn-small">Join Telegram</a></nav>
+
+<div class="page-hero"><p class="badge">LIVE - UPDATES EVERY SECOND</p><h1>12 Live Markets</h1><p class="muted">Forex, Gold, Crypto & Indices. All in one place.</p></div>
+
+<div class="chart-grid">
+  <div class="chart-card"><h3>USDJPY - Our Main Pair</h3><div id="c1"></div></div>
+  <div class="chart-card"><h3>XAUUSD - Gold</h3><div id="c2"></div></div>
+  <div class="chart-card"><h3>EURUSD</h3><div id="c3"></div></div>
+  <div class="chart-card"><h3>GBPUSD</h3><div id="c4"></div></div>
+  <div class="chart-card"><h3>GBPJPY</h3><div id="c5"></div></div>
+  <div class="chart-card"><h3>EURJPY</h3><div id="c6"></div></div>
+  <div class="chart-card"><h3>AUDUSD</h3><div id="c7"></div></div>
+  <div class="chart-card"><h3>USDCHF</h3><div id="c8"></div></div>
+  <div class="chart-card"><h3>NZDUSD</h3><div id="c9"></div></div>
+  <div class="chart-card"><h3>BTCUSD - Bitcoin</h3><div id="c10"></div></div>
+  <div class="chart-card"><h3>US30 - Dow Jones</h3><div id="c11"></div></div>
+  <div class="chart-card"><h3>NAS100 - Nasdaq</h3><div id="c12"></div></div>
+</div>
+
+<script src="https://s3.tradingview.com/tv.js"></script>
+<script>
+const pairs = [
+  ["c1","OANDA:USDJPY"],["c2","OANDA:XAUUSD"],["c3","OANDA:EURUSD"],["c4","OANDA:GBPUSD"],
+  ["c5","OANDA:GBPJPY"],["c6","OANDA:EURJPY"],["c7","OANDA:AUDUSD"],["c8","OANDA:USDCHF"],
+  ["c9","OANDA:NZDUSD"],["c10","BINANCE:BTCUSDT"],["c11","OANDA:US30USD"],["c12","OANDA:NAS100USD"]
+];
+pairs.forEach(p => {
+  new TradingView.widget({width:"100%",height:350,symbol:p[1],interval:"60",timezone:"Africa/Lagos",theme:"dark",style:"1",locale:"en",container_id:p[0]});
+});
+</script>
+
+<div class="cta"><h2>Want My Analysis On These Charts?</h2><a href="https://t.me/Mindsetisevery" target="_blank" class="btn-green big">Join Free Telegram →</a></div>
+<footer><p><b>MINDSET TRADES</b></p><p class="disclaimer">Trading involves risk. Education only, not financial advice.</p></footer>
+</body></html>
